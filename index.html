@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orxideya_Flowers</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/video.jpg">
+
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <a href="/">Orxideya_Flowers</a>
+      </div>
+      <!-- <ul>
+                <li><a href="/">Bosh sahifa</a></li>
+                <li><a href="/blog">Blog</a></li>
+                <li><a href="/gallery">Gallery</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul> -->
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Orxideya_Flowers</h1>
+      <p>"Xiva Dunyo Gullari - har bir gulni seving va tabiatni qadrlang!"</p>
+    </section>
+
+    <section class="video-section">
+      <video autoplay muted loop playsinline class="background-video">
+        <source src="/video.jpg" type="video/mp4">
+        Sizning brauzeringiz video formatini qo‘llab-quvvatlamaydi.
+      </video>
+
+      <div class="video-content">
+        <h2>Tabiatning nafis go‘zalligi</h2>
+        <p>Har bir gul o‘z hikoyasini aytadi 💐</p>
+        <a href="#shop" class="btn">Kolleksiyani ko‘rish</a>
+      </div>
+    </section>
+
+    <style>
+      .video-section {
+        position: relative;
+        height: 100vh;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        text-align: center;
+      }
+
+      .background-video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -1;
+        filter: brightness(60%);
+      }
+
+      .video-content {
+        z-index: 2;
+        padding: 20px;
+      }
+
+      .video-content h2 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 15px;
+        text-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+      }
+
+      .video-content p {
+        font-size: 1.1rem;
+        margin-bottom: 25px;
+      }
+
+      .video-content .btn {
+        background: #e91e63;
+        color: white;
+        padding: 12px 30px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: 0.3s;
+      }
+
+      .video-content .btn:hover {
+        background: #c2185b;
+      }
+    </style>
+
+    <section class="about" id="about">
+      <div class="about-content">
+        <div class="about-text">
+          <h2>Biz haqimizda</h2>
+          <p>
+            Biz “Flower Moments” jamoasimiz 💐 — sizning har bir oningizni
+            yanada go‘zal qilish uchun ishlaymiz Bizda faqaq gullar emas,yaqinlaringiz uchun sovg'alar ham mavjud.
+            Har bir buket yurakdan, tabiatdan va muhabbatdan yaratiladi.
+          </p>
+          <p>
+            🌿 Har kuni yangi gullar,
+            💌 Har bir mijozga individual e’tibor,
+            🎁 Go‘zal dizayn va tez yetkazib berish.
+          </p>
+          <a href="#dilafruz" class="btn">Ko'proq bilish</a>
+          <!-- <button id="btn">Ko‘proq bilish</button> -->
+        </div>
+        <div class="about-img">
+          <img src="/img/icon.jpg" alt="Flower Team">
+        </div>
+      </div>
+    </section>
+
+    <section id="advantages" class="advantages-section">
+      <div class="advantages-container">
+        <h2>Bizning Afzalliklarimiz</h2>
+        <p class="intro-text">
+          Biz har bir guldasta orqali sizga quvonch, ishonch va estetik go‘zallik ulashamiz.
+        </p>
+
+        <div class="advantages-grid">
+          <div class="adv-card">
+            <span>🚚</span>
+            <h3>Tez Yetkazib Berish</h3>
+            <p>Buyurtmangiz 2 soat ichida manzilingizga yetkaziladi.</p>
+          </div>
+
+          <div class="adv-card">
+            <span>🌿</span>
+            <h3>Ekologik Toza</h3>
+            <p>Biz faqat tabiiy, qayta ishlanadigan materiallardan foydalanamiz.</p>
+          </div>
+
+          <div class="adv-card">
+            <span>💐</span>
+            <h3>Eksklyuziv Dizayn</h3>
+            <p>Har bir buket professional floristlar tomonidan yaratiladi.</p>
+          </div>
+
+          <div class="adv-card">
+            <span>💬</span>
+            <h3>24/7 Qo‘llab-quvvatlash</h3>
+            <p>Har qanday savolingiz uchun jamoamiz doimo onlayn.</p>
+          </div>
+
+          <div class="adv-card">
+            <span>🎁</span>
+            <h3>Shaxsiy Sovg‘alar</h3>
+            <p>Ismingiz yoki xabar bilan kartochka qo‘shish imkoniyati mavjud.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="about" class="about-section">
+      <div class="about-container">
+        <div class="about-image" id="dilafruz">
+          <img src="/flowers.jpg" alt="Flowers Shop">
+        </div>
+        <div class="about-text">
+          <h2>Biz haqimizda</h2>
+          <p>
+            Biz — gullar orqali his-tuyg‘ularni ifodalovchi jamoamiz.
+            Har bir buket — bu bir hikoya, bir tabassum, bir iliqlikdir.
+          </p>
+          <p>
+            “Orxideya_Flowers” platformasi orqali siz nafaqat guldasta buyurtma berasiz,
+            balki eng yaqin insonlaringizga quvonch ulashasiz.
+          </p>
+          <p>
+            Bizning maqsadimiz — sifatli, ekologik toza va estetik jihatdan mukammal
+            gullarni har bir inson hayotiga olib kirishdir.
+          </p>
+          <p><strong>💐 Biz bilan gul atrofida hayot yanada go‘zal.</strong></p>
+        </div>
+      </div>
+    </section>
+    <style>
+      .advantages-section {
+        background: #fffafc;
+        padding: 100px 10%;
+        text-align: center;
+      }
+
+      .advantages-container h2 {
+        font-size: 2.2rem;
+        color: #e91e63;
+        margin-bottom: 15px;
+      }
+
+      .intro-text {
+        font-size: 1.1rem;
+        color: #555;
+        margin-bottom: 50px;
+      }
+
+      .advantages-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 30px;
+      }
+
+      .adv-card {
+        background: #fff;
+        border-radius: 15px;
+        padding: 30px 20px;
+        box-shadow: 0 10px 25px rgba(233, 30, 99, 0.15);
+        transition: all 0.4s ease;
+      }
+
+      .adv-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(233, 30, 99, 0.25);
+      }
+
+      .adv-card span {
+        font-size: 2.5rem;
+        display: block;
+        margin-bottom: 15px;
+      }
+
+      .adv-card h3 {
+        color: #e91e63;
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+      }
+
+      .adv-card p {
+        color: #555;
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+    </style>
+    <section id="shop" class="products-section">
+      <div class="container">
+        <h2>Flowers type</h2>
+        <p class="section-subtitle">
+          Har bir buket yurakdan yaratilgan 💐 — o‘zingizga mosini tanlang.
+        </p>
+
+        <div class="product-grid">
+
+          <div class="product-card">
+            <img src="/img/flowerr.jpg" alt="Red Roses">
+            <h3></h3>
+            <p class="price"></p>
+            <a href="#order" class="btn">Buyurtma berish</a>
+          </div>
+
+          <div class="product-card">
+            <img src="/img/love.jpg" alt="Tulips">
+            <h3> </h3>
+            <p class="price"></p>
+            <a href="#order" class="btn">Buyurtma berish</a>
+          </div>
+
+          <div class="product-card">
+            <img src="/img/obsore.jpg" alt="Sunflowers">
+            <h3></h3>
+            <p class="price"></p>
+            <a href="#order" class="btn">Buyurtma berish</a>
+          </div>
+
+          <div class="product-card">
+            <img src="/img/flwer.jpg" alt="Mixed Bouquet">
+            <h3> </h3>
+            <p class="price"></p>
+            <a href="#order" class="btn">Buyurtma berish</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <style>
+      .about-section {
+        padding: 80px 10%;
+        background: #fffafc;
+        color: #333;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .about-container {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 50px;
+        max-width: 1200px;
+      }
+
+      .about-image img {
+        width: 450px;
+        height: auto;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(233, 30, 99, 0.2);
+        transition: transform 0.5s;
+      }
+
+      .about-image img:hover {
+        transform: scale(1.05);
+      }
+
+      .about-text {
+        flex: 1;
+        min-width: 300px;
+      }
+
+      .about-text h2 {
+        font-size: 2.2rem;
+        color: #e91e63;
+        margin-bottom: 20px;
+      }
+
+      .about-text p {
+        font-size: 1.05rem;
+        line-height: 1.7;
+        margin-bottom: 15px;
+      }
+    </style>
+
+    <style>
+      .about {
+        padding: 70px 10%;
+        background: #fffafc;
+      }
+
+      .about-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        flex-wrap: wrap;
+      }
+
+      .about-text {
+        flex: 1 1 350px;
+      }
+
+      .about-text h2 {
+        color: #364f7c;
+        font-size: 2rem;
+        margin-bottom: 15px;
+      }
+
+      .about-text p {
+        color: #555;
+        line-height: 1.6;
+        margin-bottom: 15px;
+      }
+
+      .btn {
+        background: #ad45b6;
+        color: #fff;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background: #c23c6d;
+      }
+
+      .about-img {
+        flex: 1 1 300px;
+        text-align: center;
+      }
+
+      .about-img img {
+        width: 100%;
+        max-width: 350px;
+        border-radius: 20px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+    </style>
+
+    <section class="medium-video" id="video">
+      <h2>🌷Orxideya_store</h2>
+      <div class="video-wrapper">
+        <video controls autoplay muted loop>
+          <source src="/img/vd.MOV" type="video/mp4">
+          Sizning brauzeringiz videoni qo‘llab-quvvatlamaydi.
+        </video>
+      </div>
+      <div class="hidden">🌸 Gullar bilan yangi hayot!</div>
+      <button id="openModal">Buyurtma berish</button>
+
+      <div id="modal" class="modal">
+        <div class="modal-content">
+          <span id="closeModal">&times;</span>
+          <h2>Buyurtma berish</h2>
+          <p>Ismingiz va raqamingizni yozing, biz sizga bog‘lanamiz!</p>
+        </div>
+      </div>
+    </section>
+    </style>
+    <section id="flowers">
+      <h2>🌸 Bizning gullar</h2>
+      <p class="subtitle">Har bir buket — mehr va go‘zallik ramzi 💐</p>
+
+      <div class="flowers-grid">
+        <div class="flower-card">
+          <img src="/img/flowers5.jpg" alt="Atirgul">
+          <h3>Romantik atirgul</h3>
+          <p>Nafis hidli qizil gullar — sevgi ifodasi.</p>
+          <button>Sotib olish</button>
+        </div>
+
+        <div class="flower-card">
+          <img src="/img/lola.jpg" alt="Lola">
+          <h3>Bahor lolalari</h3>
+          <p>Yorqin ranglar bilan bahor kayfiyati sovg‘a eting.</p>
+          <button>Sotib olish</button>
+        </div>
+
+        <div class="flower-card">
+          <img src="/img/coclate.jpg" alt="Orxideya">
+          <h3>Orxideya buketi</h3>
+          <p>Murakkab go‘zallik va nafislik timsoli.</p>
+          <button>Sotib olish</button>
+        </div>
+      </div>
+    </section>
+
+
+    <style>
+      #flowers {
+        text-align: center;
+        padding: 60px 20px;
+        background: #fff;
+        color: #333;
+      }
+
+      #flowers h2 {
+        font-size: 2rem;
+        margin-bottom: 10px;
+        color: #ff7aa2;
+      }
+
+      #flowers .subtitle {
+        color: #777;
+        margin-bottom: 40px;
+        font-size: 1rem;
+      }
+
+      .flowers-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      .flower-card {
+        background: #fafafa;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .flower-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+      }
+
+      .flower-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 10px;
+        margin-bottom: 15px;
+      }
+
+      .flower-card h3 {
+        color: #222;
+        margin-bottom: 8px;
+      }
+
+      .flower-card p {
+        color: #555;
+        font-size: 0.9rem;
+        margin-bottom: 12px;
+      }
+
+      .flower-card button {
+        background: #ff7aa2;
+        border: none;
+        color: #fff;
+        padding: 10px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 0.9rem;
+        transition: background 0.3s ease;
+      }
+
+      .flower-card button:hover {
+        background: #8d4e63;
+      }
+    </style>
+
+    <section class="gallery">
+      <div class="image-grid">
+        <div class="image-item"><img src="/img/flowers10.jpg" alt="Gul 1"></div>
+        <div class="image-item"><img src="/img/flowers2.jpg" alt="Gul 3"></div>
+        <div class="image-item"><img src="/img/flowers3.jpg" alt="Gul 4"></div>
+        <div class="image-item"><img src="/img/flowers4.jpg" alt="Gul 5"></div>
+        <div class="image-item"><img src="/img/flowers5.jpg" alt="Gul 6"></div>
+        <div class="image-item"><img src="/img/flowers6.jpg" alt="Gul 7"></div>
+        <div class="image-item"><img src="/img/flowers7.jpg" alt="Gul 8"></div>
+        <div class="image-item"><img src="/img/flowers8.jpg" alt="Gul 9"></div>
+        <div class="image-item"><img src="/img/flowers9.jpg" alt="Gul 10"></div>
+        <div class="image-item"><img src="/img/flowers1.jpg" alt="Gul 2"></div>
+      </div>
+    </section>
+    <!-- <section class="contact">
+            <h2>Murojat uchun</h2>
+            <form id="contact-form">
+                <label for="name">Ismingiz:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Xabar:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Yuborish</button>
+            </form>
+        </section>
+    </main> -->
+
+    <style>
+      * {
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+      }
+
+      body {
+        background: #fafafa;
+        margin: 0;
+        padding: 0;
+        color: #222;
+      }
+
+      .container {
+        max-width: 800px;
+        margin: 40px auto;
+        background: #fff;
+        border-radius: 16px;
+        padding: 30px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+      }
+
+      h1 {
+        text-align: center;
+        color: #4a42b3;
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      label {
+        font-weight: 500;
+      }
+
+      input,
+      textarea,
+      select {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 15px;
+        transition: 0.2s;
+      }
+
+      input:focus,
+      textarea:focus {
+        border-color: #4d43a1;
+        outline: none;
+      }
+
+      .cart {
+        background: #f9f9f9;
+        border-radius: 12px;
+        padding: 15px;
+      }
+
+      .cart-item {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 6px;
+      }
+
+      .btn {
+        background: #5965d4;
+        color: #fff;
+        padding: 12px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background: #9fb833;
+      }
+
+      .message {
+        text-align: center;
+        margin-top: 15px;
+        color: rgb(94, 192, 94);
+        font-weight: 500;
+      }
+
+      @media (max-width: 600px) {
+        .container {
+          margin: 20px;
+          padding: 20px;
+        }
+      }
+    </style>
+    </head>
+
+    <body>
+
+
+      <script>
+        // Demo savat
+        const cart = [
+          { name: "Atirgul guldasta", price: 85000, qty: 1 },
+          { name: "Lola guldasta", price: 65000, qty: 2 }
+        ];
+
+        function renderCart() {
+          const cartBox = document.getElementById("cart");
+          cartBox.innerHTML = "";
+          let total = 0;
+          cart.forEach(item => {
+            const line = document.createElement("div");
+            line.classList.add("cart-item");
+            line.innerHTML = `<span>${item.name} × ${item.qty}</span><span>${(item.price * item.qty).toLocaleString()} so'm</span>`;
+            cartBox.appendChild(line);
+            total += item.price * item.qty;
+          });
+          const ship = 15000;
+          const totalLine = document.createElement("div");
+          totalLine.classList.add("cart-item");
+          totalLine.innerHTML = `<strong>Jami (yetkazish bilan):</strong><strong>${(total + ship).toLocaleString()} so'm</strong>`;
+          cartBox.appendChild(totalLine);
+        }
+        renderCart();
+
+        // Formni yuborish
+        document.getElementById("orderForm").addEventListener("submit", e => {
+          e.preventDefault();
+          const name = document.getElementById("name").value.trim();
+          const phone = document.getElementById("phone").value.trim();
+          const address = document.getElementById("address").value.trim();
+          const note = document.getElementById("note").value.trim();
+          const payment = document.getElementById("payment").value;
+
+          if (!name || !phone || !address) {
+            alert("Iltimos barcha majburiy maydonlarni to‘ldiring!");
+            return;
+          }
+
+          // Buyurtma ma'lumotlari
+          const order = {
+            customer: { name, phone, address },
+            note,
+            payment,
+            items: cart
+          };
+
+          console.log("Buyurtma yuborildi:", order);
+          document.getElementById("message").textContent =
+            "✅ Buyurtmangiz qabul qilindi! Tez orada siz bilan bog‘lanamiz.";
+
+          // Tozalash
+          e.target.reset();
+          setTimeout(() => {
+            document.getElementById("message").textContent = "";
+          }, 4000);
+        });
+      </script>
+      <style>
+        * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+          font-family: Poppins, sans-serif;
+        }
+
+        body {
+          min-height: 100vh;
+          display: flex;
+          flex-direction: column;
+          background: #fafafa;
+        }
+
+        header {
+          text-align: center;
+          padding: 40px 20px;
+          background: #fff;
+        }
+
+        header h1 {
+          color: #431ee9;
+        }
+
+        main {
+          flex: 1;
+          padding: 30px 20px;
+          text-align: center;
+        }
+
+        button {
+          background: #3d1ee9;
+          color: #fff;
+          border: none;
+          padding: 12px 24px;
+          border-radius: 8px;
+          font-size: 16px;
+          cursor: pointer;
+          margin-top: 15px;
+          transition: 0.3s;
+        }
+
+        button:hover {
+          background: #769b21;
+        }
+
+        #map {
+          width: 100%;
+          height: 60vh;
+          /* 🔹 Butun pastki qismini egallaydi */
+          margin-top: auto;
+          border-top: 3px solid #1e21e9;
+          background: #ddd;
+        }
+
+        iframe {
+          width: 100%;
+          height: 100%;
+          border: none;
+        }
+
+        /* <div class="container"><h1>Buyurtma berish</h1><form id="orderForm"><div><label>Ism va familiya:</label><input type="text" id="name" placeholder="Masalan: Dilnoza Karimova" required /></div><div><label>Telefon raqamingiz:</label><input type="tel" id="phone" placeholder="+998901234567" required /></div><div><label>Manzil:</label><textarea id="address" rows="3" placeholder="Masalan: Toshkent, Chilonzor..." required></textarea></div><div><label>Izoh (ixtiyoriy):</label><textarea id="note" rows="2" placeholder="Gullarni soat 10:00 da yetkazib bering"></textarea></div><h3>🛒 Sizning savatingiz</h3><div class="cart" id="cart"></div><div><label>To‘lov turi:</label><select id="payment"><option value="naqd">Naqd (yetkazilganda)</option><option value="karta">Karta orqali</option></select></div><button type="submit" class="btn">Buyurtmani yuborish</button></form><div class="message" id="message"></div></div><style>.products-section {
+          background: #fff;
+          padding: 100px 10%;
+          text-align: center;
+        } */
+
+        .products-section h2 {
+          font-size: 2.2rem;
+          color: #e91e63;
+          margin-bottom: 10px;
+        }
+
+        .section-subtitle {
+          color: #666;
+          font-size: 1rem;
+          margin-bottom: 50px;
+        }
+
+        .product-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+          gap: 40px;
+        }
+
+        .product-card {
+          background: #fffafc;
+          border-radius: 20px;
+          box-shadow: 0 10px 30px rgba(233, 30, 99, 0.1);
+          overflow: hidden;
+          transition: all 0.4s ease;
+        }
+
+        .product-card:hover {
+          transform: translateY(-8px);
+          box-shadow: 0 20px 40px rgba(233, 30, 99, 0.25);
+        }
+
+        .product-card img {
+          width: 100%;
+          height: 250px;
+          object-fit: cover;
+        }
+
+        .product-card h3 {
+          font-size: 1.2rem;
+          color: #333;
+          margin: 15px 0 5px;
+        }
+
+        .product-card .price {
+          color: #e91e63;
+          font-weight: 600;
+          margin-bottom: 15px;
+        }
+
+        .product-card .btn {
+          display: inline-block;
+          background: #e91e63;
+          color: #fff;
+          padding: 10px 25px;
+          border-radius: 25px;
+          text-decoration: none;
+          font-weight: 500;
+          margin-bottom: 20px;
+          transition: 0.3s;
+        }
+
+        .product-card .btn:hover {
+          background: #c2185b;
+        }
+      </style>
+
+
+      <header>
+        <h1>Bizni joylashuvdan toping </h1>
+      </header>
+
+      <main>
+        <p>Saytimizni pastki qismida sizning aniq joylashuvingiz xaritada ko‘rsatiladi.</p>
+        <button id="locateBtn">📍 Joylashuvni aniqlash</button>
+      </main>
+
+      <div id="map">Joylashuv aniqlanmoqda...</div>
+
+      <script>
+        const mapDiv = document.getElementById('map');
+        const btn = document.getElementById('locateBtn');
+
+        btn.addEventListener('click', () => {
+          if (!navigator.geolocation) {
+            mapDiv.textContent = "Brauzeringiz geolokatsiyani qo'llab-quvvatlamaydi 😞";
+            return;
+          }
+          btn.textContent = "⏳ Joylashuv aniqlanmoqda...";
+          navigator.geolocation.getCurrentPosition(showMap, showError);
+        });
+
+        function showMap(position) {
+          const lat = position.coords.latitude;
+          const lon = position.coords.longitude;
+          const mapUrl = `https://maps.google.com/maps?q=${lat},${lon}&z=15&output=embed`;
+          mapDiv.innerHTML = `<iframe src="${mapUrl}" allowfullscreen></iframe>`;
+          btn.textContent = "✅ Joylashuv aniqlandi";
+        }
+
+        function showError(error) {
+          mapDiv.textContent = "Joylashuvni aniqlashda xatolik: " + error.message;
+          btn.textContent = "Joylashuvni aniqlash";
+        }
+      </script>
+
+      <footer>
+        <div class="footer-top">
+          <div class="footer-col">
+            <h4>Orxideya_Flowers</h4>
+            <p>Go‘zal buketlar va yangi gullar do‘koni.</p>
+          </div>
+          <div class="boglanish">
+            <h4>Bog‘lanish</h4>
+            <p>📍 Адрес: Город Хива (do’stlik dukon,asal dukon yoni.)</p>
+            <p>📞 +998994314015</p>
+            <p>🕒 Dushanba–Yakshanba: 9:00–21:00</p>
+          </div>
+          <!-- <div class="footer-col">
+      <h4>Bo‘limlar</h4>
+      <a href="#">Do‘kon</a>
+      <a href="#">Xizmatlar</a>
+      <a href="#">Aloqa</a>
+    </div> -->
+
+          <div class="footer-col">
+            <h4>Bizni kuzatib boring</h4>
+            <div class="social-icons">
+              <a href="https://www.instagram.com/orxideya_flowers_xiva?igsh=MXZvd3BobGtzMGc2cg==" target="_blank"
+                aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path
+                    d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm0 2h10c1.7 0 3 1.3 3 3v10c0 1.7-1.3 3-3 3H7c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3zm10.5 1a1.5 1.5 0 110 3 1.5 1.5 0 010-3zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z" />
+                </svg>
+              </a>
+              <a href="https://t.me/xiva_dunyo_gullari" target="_blank" aria-label="Telegram">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path d="M22 3L2 11.5l6 2 2.5 7L14 16l8-13z" />
+                </svg>
+              </a>
+              <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path d="M18 2h-3a4 4 0 00-4 4v3H8v4h3v9h4v-9h3l1-4h-4V6a1 1 0 011-1h3V2z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <script>
+          document.getElementById('year').textContent = new Date().getFullYear();
+        </script>
+
+        <footer>
+          <p>&copy; 2025 Orxideya_Flowers. Barcha huquqlar himoyalangan.</p>
+        </footer>
+
+
+        <script src="/script.js"></script>
+    </body>
+
+</html>
