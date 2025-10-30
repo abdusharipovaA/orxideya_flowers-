@@ -1,4 +1,5 @@
 // Dinamik Yangiliklarni olish (AJAX yoki API orqali)
+// Js professional changed
 document.addEventListener("DOMContentLoaded", function() {
     fetch('https://api.example.com/news')
         .then(response => response.json())
